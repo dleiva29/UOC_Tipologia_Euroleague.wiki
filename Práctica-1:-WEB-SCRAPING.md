@@ -1,1 +1,2 @@
-# WEB SCRAPING
+# Práctica 1: WEB SCRAPING
+Práctica realizada dentro de la asignatura de _Tipología y ciclo de vida de los dato_ dentro del _Màster Universitari Ciència de Dades_ impartido en la _Universitat Oberta de Catalunya_ el primer semestre del curso 2020/21
