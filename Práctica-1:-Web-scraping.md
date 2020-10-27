@@ -13,4 +13,4 @@ La actividad ha sido realiza por:
 * **csv/data_averages.csv**: Conjunto de datos con las estadísticas promedio de los jugadores en activo en la temporada 2020/21 de la Euroleague. 
 ### Recursos:
 1. Lawson, R. (2015). _Web Scraping with Python_. Packt Publishing Ltd. Chapter 2. Scraping the Data.
-2. Munzert, S. (2015). _Automated Data Collection with R: A Practical Guide to Web Scraping and Text Mining_. Chapter 9. Scraoubg the Web
+2. Munzert, S. (2015). _Automated Data Collection with R: A Practical Guide to Web Scraping and Text Mining_. Chapter 9. Scraping the Web
