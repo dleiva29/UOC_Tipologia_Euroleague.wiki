@@ -1,6 +1,6 @@
-## Práctica 1: WEB SCRAPING
-### Descripción
-Práctica realizada dentro de la asignatura de _Tipología y ciclo de vida de los dato_ dentro del _Màster Universitari Ciència de Dades_ impartido en la _Universitat Oberta de Catalunya_ el primer semestre del curso 2020/21. En ella se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer las estadísticas de los jugadores de la _Euroleague_ de basket de la web [Euroleague.net](https://www.euroleague.net/). Se generan dos datasets, unos con las estadísticas de cada jugador y temporada jugada y un segundo dataset con las medias de cada jugador en esta competición.
+## Pràctica 1: WEB SCRAPING
+### Descripcció
+Pràctica realitzada dins de l'assignatura de _Tipologia i cicle de vida de les dades_ dins del _Màster Universitari Ciència de Dades_ impartit a la _Universitat Oberta de Catalunya_ el primer semestre del curs 2020/21. S'hi apliquen tècniques de web scraping mitjançant el llenguatge de programació Python per extreure les estadístiques dels jugadors de l' _Euroleague_ de basket a la web [Euroleague.net](https://www.euroleague.net/). Se generan dos datasets, unos con las estadísticas de cada jugador y temporada jugada y un segundo dataset con las medias de cada jugador en esta competición.
 ### Miembros del equipo
 La actividad ha sido realiza por:
 * Álvaro Díaz
